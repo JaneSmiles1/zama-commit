@@ -20,3 +20,4 @@ tryit
 tryon
 putiy
 rest
+paste
